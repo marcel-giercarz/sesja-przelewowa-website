@@ -81,6 +81,13 @@
   --bs-btn-active-border-color: var(--bs-tertiary-bg);
 }
 
+/* Cards */
+.card {
+  --bs-card-border-width: 0;
+  --bs-card-border-radius: var(--bs-border-radius-xl);
+  --bs-card-inner-border-radius: var(--bs-border-radius-xl);
+}
+
 /* Navbar */
 .navbar {
   --bs-navbar-color: var(--bs-body-color);
@@ -111,4 +118,49 @@ h2 {
 
 .lead {
   max-width: 40rem;
+}
+
+/* Link arrow */
+.link-arrow::after {
+  content: " \2192";
+  content: " \2192" / "";
+}
+
+/* Card hover */
+.card-hover {
+  transition: transform .3s cubic-bezier(.2, .8, .2, 1), box-shadow .3s cubic-bezier(.2, .8, .2, 1);
+}
+
+.card-hover:hover,
+.card-hover:focus-within {
+  transform: translateY(-4px);
+  box-shadow: var(--bs-box-shadow) !important;
+}
+
+/* Photo duotone */
+.duotone {
+  background-color: var(--bs-primary);
+}
+
+.duotone img {
+  filter: grayscale(1) contrast(1.1);
+  mix-blend-mode: screen;
+}
+
+/* Blue pattern */
+.bg-pattern {
+  background-image: url("../img/wzor.svg");
+  background-size: 160px 160px;
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  .card-hover {
+    transition: none;
+  }
+
+  .card-hover:hover,
+  .card-hover:focus-within {
+    transform: none;
+  }
 }
