@@ -120,6 +120,19 @@ h2 {
   max-width: 40rem;
 }
 
+/* Price leader */
+.menu-row::before {
+  content: "";
+  order: 2;
+  flex: 1;
+  min-width: 1rem;
+  border-bottom: 1px dotted var(--bs-secondary-color);
+}
+
+.menu-row > .price {
+  order: 3;
+}
+
 /* Link arrow */
 .link-arrow::after {
   content: " \2192";
